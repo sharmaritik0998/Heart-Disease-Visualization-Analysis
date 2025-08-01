@@ -46,4 +46,4 @@ The notebook includes:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/heart-disease-visualization.git
+   git clone https://github.com/sharmaritik0998/heart-disease-visualization.git
